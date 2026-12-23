@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
-        <TargetFramework>net8.0</TargetFramework>
+        <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
         <Title>UrlFriendly</Title>
         <Authors>endpointsystems</Authors>
         <Description>Taken from Johan Bostrom's blog, this code helps normalize characters to SEO and URL-friendly content, removing spaces, diacritics and international characters.</Description>
@@ -9,25 +9,19 @@
         <PackageTags>SEO, url, text</PackageTags>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <PackageReadmeFile>README.md</PackageReadmeFile>
-        <PackageReleaseNotes>Dependency updates, upgrade to net8.0</PackageReleaseNotes>
-        <PackageVersion>8.0.0</PackageVersion>
+        <PackageReleaseNotes>Package dependency updates and .net11 support</PackageReleaseNotes>
+        <PackageVersion>10.0.0</PackageVersion>
         <PackageLicenseExpression>MIT</PackageLicenseExpression>
         <PackageIcon>icon.png</PackageIcon>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <RepositoryType>GitHub</RepositoryType>
         <PackageProjectUrl>https://endpointsystems.com/blog/eps-extensions-nuget-packages</PackageProjectUrl>
+        <PackageIcon>icon.png</PackageIcon>
         <LangVersion>10</LangVersion>
     </PropertyGroup>
     <ItemGroup>
-        <None Update="README.md">
-            <Pack>true</Pack>
-            <PackagePath>/</PackagePath>
-        </None>
-      <None Update="icon.png">
-        <Pack>true</Pack>
-        <Visible>false</Visible>
-        <PackagePath>/</PackagePath>
-      </None>
+        <None Include="README.md" Pack="true" PackagePath="\" />
+        <None Include="icon.png" Pack="true" PackagePath="\" Visible="false" />
     </ItemGroup>
 
 </Project>

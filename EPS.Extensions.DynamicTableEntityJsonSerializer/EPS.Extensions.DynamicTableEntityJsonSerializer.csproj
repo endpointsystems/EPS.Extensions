@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<TargetFrameworks>netstandard2.0;net6.0</TargetFrameworks>
+		<TargetFramework>netstandard2.0</TargetFramework>
 		<AssemblyName>EPS.Extensiosn.DynamicTableEntityJsonSerializer</AssemblyName>
 		<Authors>endpointsystems</Authors>
 		<Copyright>2021 Endpoint Systems. All rights reserved.</Copyright>
@@ -13,24 +13,21 @@
 		<PackageId>EPS.Extensions.DynamicTableEntityJsonSerializer</PackageId>
 		<PackageTags>Azure, Table Storage, ExpandoObject, DynamicTableEntity, JsonSerializer</PackageTags>
 		<PackageReleaseNotes>Dependency updates.</PackageReleaseNotes>
-		<PackageVersion>6.0.2</PackageVersion>
+		<PackageVersion>6.0.3</PackageVersion>
 		<RepositoryUrl>https://github.com/endpointsystems/EPS.Extensions</RepositoryUrl>
 		<RepositoryType>GitHub</RepositoryType>
 		<Title>DynamicTableEntity JsonSerializer</Title>
+        <IsPackable>true</IsPackable>
 		<LangVersion>10</LangVersion>
 		<Nullable>enable</Nullable>
 	</PropertyGroup>
-	<ItemGroup>
-		<Content Include="icon.png">
-			<Pack>true</Pack>
-			<Visible>false</Visible>
-			<PackagePath>/</PackagePath>
-			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
-		</Content>
-	</ItemGroup>
+    <ItemGroup>
+    	<None Include="icon.png" Pack="true" PackagePath="\" />
+  	</ItemGroup>		
 
 	<ItemGroup>
 		<PackageReference Include="Microsoft.Azure.Cosmos.Table" Version="1.0.8" />
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
 	</ItemGroup>
 
 </Project>

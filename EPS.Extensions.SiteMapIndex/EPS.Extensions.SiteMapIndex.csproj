@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
-        <TargetFramework>net10.0</TargetFramework>
+        <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
         <AssemblyName>EPS.Extensions.SiteMapIndex</AssemblyName>
         <RootNamespace>EPS.Extensions.SiteMapIndex</RootNamespace>
         <PackageId>EPS.Extensions.SiteMapIndex</PackageId>
@@ -15,20 +15,15 @@
         <RepositoryUrl>https://github.com/endpointsystems/EPS.Extensions</RepositoryUrl>
         <RepositoryType>GitHub</RepositoryType>
         <PackageTags>site map, sitemap, site map index, sitemapindex</PackageTags>
-        <PackageReleaseNotes>upgrade to net10.0</PackageReleaseNotes>
+        <PackageReleaseNotes>Package dependency updates and .net11 support</PackageReleaseNotes>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-        <PackageVersion>10.0.0</PackageVersion>
+        <PackageVersion>11.0.0</PackageVersion>
         <LangVersion>13</LangVersion>
+        <PackageIcon>icon.png</PackageIcon>
+        <IsPackable>true</IsPackable>
     </PropertyGroup>
     <ItemGroup>
-        <None Update="icon.png">
-            <Pack>true</Pack>
-            <Visible>false</Visible>
-            <PackagePath>/</PackagePath>
-        </None>
-        <None Update="README.md">
-            <Pack>true</Pack>
-            <PackagePath>/</PackagePath>
-        </None>
+    	<None Include="icon.png" Pack="true" PackagePath="\" />
+        <None Include="README.md" Pack="true" PackagePath="\" />
     </ItemGroup>
 </Project>

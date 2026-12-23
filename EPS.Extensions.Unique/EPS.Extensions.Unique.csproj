@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
-        <TargetFramework>net8.0</TargetFramework>
+        <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
         <Title>EPS.Extensions.Unique</Title>
         <Description>Build unique alphanumeric character string with or without JSON-friendly punctuation characters included.   </Description>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
@@ -10,25 +10,18 @@
         <PackageIcon>icon.png</PackageIcon>
         <PackageLicenseExpression>MIT</PackageLicenseExpression>
         <PackageProjectUrl>https://endpointsystems.com/blog/eps-extensions-nuget-packages</PackageProjectUrl>
-        <PackageReleaseNotes>Add two new methods to give random uppercase and lowercase characters.</PackageReleaseNotes>
+        <PackageReleaseNotes>Package dependency updates and .net11 support</PackageReleaseNotes>
         <PackageTags>GUID,UUID,uniqueId, GeneratePassword</PackageTags>
-        <PackageVersion>8.0.1</PackageVersion>
+        <PackageVersion>10.0.0</PackageVersion>
         <RepositoryUrl>https://github.com/endpointsystems/EPS.Extensions</RepositoryUrl>
         <RepositoryType>GitHub</RepositoryType>
+        <IsPackable>true</IsPackable>
         <LangVersion>10</LangVersion>
         <Nullable>enable</Nullable>
     </PropertyGroup>
-
     <ItemGroup>
-        <None Update="icon.png">
-            <Pack>true</Pack>
-            <Visible>false</Visible>
-            <PackagePath>/</PackagePath>
-        </None>
-        <None Update="README.md">
-            <Pack>true</Pack>
-            <PackagePath>/</PackagePath>
-        </None>
+    	<None Include="icon.png" Pack="true" PackagePath="\" />
+        <None Include="README.md" Pack="true" PackagePath="\" />
     </ItemGroup>
 
 </Project>

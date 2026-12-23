@@ -9,23 +9,24 @@
         <RepositoryUrl>https://github.com/endpointsystems/EPS.Extensions</RepositoryUrl>
         <RepositoryType>GitHub</RepositoryType>
         <PackageTags>Markdown, YAML, YAML front-end, SEO, Markdig, YamlDotNet</PackageTags>
-        <PackageReleaseNotes>Fix critical bug in markdown read</PackageReleaseNotes>
-        <PackageVersion>10.2.3</PackageVersion>
+        <PackageReleaseNotes>Package dependency updates and .net11 support</PackageReleaseNotes>
+        <PackageVersion>11.0.0</PackageVersion>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <PackageIcon>icon.png</PackageIcon>
         <LangVersion>13</LangVersion>
         <Nullable>enable</Nullable>
-        <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+        <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
+        <IsPackable>true</IsPackable>
     </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="Html2Markdown" Version="7.1.2.20" />
-      <PackageReference Include="Markdig" Version="1.1.1" />
-      <PackageReference Include="YamlDotNet" Version="16.3.0" />
+      <PackageReference Include="Html2Markdown" Version="9.0.0.26" />
+      <PackageReference Include="Markdig" Version="1.8.0" />
+      <PackageReference Include="YamlDotNet" Version="18.1.2" />
     </ItemGroup>
     <ItemGroup>
-        <None Include="README.md" Pack="true" PackagePath="/" />
-        <None Include="icon.png" Pack="true" PackagePath="/" Visible="false" />
+        <None Include="README.md" Pack="true" PackagePath="\" />
+        <None Include="icon.png" Pack="true" PackagePath="\" Visible="false" />
     </ItemGroup>
 
 </Project>

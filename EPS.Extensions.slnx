@@ -1,0 +1,17 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/examples/" />
+  <Folder Name="/test/">
+    <Project Path="test/EPS.Extensions.Test/EPS.Extensions.Test.csproj" />
+  </Folder>
+  <Project Path="EPS.Extensions.DynamicTableEntityJsonSerializer/EPS.Extensions.DynamicTableEntityJsonSerializer.csproj" />
+  <Project Path="EPS.Extensions.RedisConfig/EPS.Extensions.RedisConfig.csproj" />
+  <Project Path="EPS.Extensions.SiteMapIndex/EPS.Extensions.SiteMapIndex.csproj" />
+  <Project Path="EPS.Extensions.Unique/EPS.Extensions.Unique.csproj" />
+  <Project Path="EPS.Extensions.UrlFriendly/EPS.Extensions.UrlFriendly.csproj" />
+  <Project Path="EPS.Extensions.YamlMarkdown/EPS.Extensions.YamlMarkdown.csproj" />
+</Solution>
